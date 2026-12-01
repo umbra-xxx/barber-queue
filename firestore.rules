@@ -1,0 +1,13 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ลูกค้าอ่านคิวได้ (ไม่ต้องล็อกอิน)
+    match /queues/{id} {
+      allow read: if true;
+      allow create, update, delete: if true; // ดูหมายเหตุใน README ข้อ "ความปลอดภัย"
+    }
+    match /counters/{id} {
+      allow read, write: if true;
+    }
+  }
+}
