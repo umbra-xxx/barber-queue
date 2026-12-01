@@ -38,13 +38,8 @@ Tech stack: Next.js 14 (App Router) · Tailwind CSS · Firebase Firestore (Real-
 
 <img width="324" height="365" alt="image" src="https://github.com/user-attachments/assets/d583a250-eaed-4ed2-a1f1-142e071d5b18" />
 
-สีสถานะ (Visual Status Indicator)
-สีหน้าจอ	สถานะ	ข้อความที่ลูกค้าเห็น
-🔵 ฟ้า	รอคิวตามปกติ (มีคิวรอก่อนหน้าตั้งแต่ 2 คิวขึ้นไป)	"รอคิวตามปกติ"
-🟡 เหลือง	เหลืออีก 1 คิวจะถึงคิวคุณ	"เตรียมตัว! เหลืออีก 1 คิวจะถึงคิวของคุณ กรุณาเตรียมตัวเข้าร้านได้เลย"
-🟢 เขียว	ถึงคิวแล้ว	"ถึงคิวของคุณแล้ว! เชิญเข้ารับบริการ"
-⚪ เทา	บริการเสร็จสิ้นแล้ว	"เสร็จสิ้นแล้ว ขอบคุณที่ใช้บริการ"
-🔴 แดง	ถูกข้ามคิว	"ข้ามคิวของคุณแล้ว กรุณาติดต่อพนักงานที่ร้าน"
+<img width="678" height="345" alt="image" src="https://github.com/user-attachments/assets/e14f1c84-e0b4-4765-8e48-11e4487841dc" />
+
 การคำนวณเวลารอโดยประมาณ
 เวลารอ = ผลรวมเวลาบริการของคิวที่รออยู่ก่อนหน้า
        + เวลาที่เหลือของคิวที่กำลังให้บริการ (เวลาบริการ - เวลาที่ผ่านไป)
@@ -56,19 +51,8 @@ Tech stack: Next.js 14 (App Router) · Tailwind CSS · Firebase Firestore (Real-
 
 <img width="341" height="251" alt="image" src="https://github.com/user-attachments/assets/a62dda5d-4720-434b-8147-8622c72a2ede" />
 
-โครงสร้างโปรเจกต์
-app/
-  layout.jsx            ฟอนต์ไทย + metadata
-  page.jsx              หน้าแรก
-  admin/page.jsx        หน้าร้าน (PIN, เพิ่มคิว, ควบคุมคิว, QR, ล้างคิว)
-  queue/[id]/page.jsx   หน้าลูกค้า
-  display/page.jsx      จอหน้าร้าน
-components/             QRModal, QueueOverview
-hooks/useTodayQueues.js Real-time listener ของคิววันนี้
-lib/firebase.js         เริ่มต้น Firebase
-lib/queue.js            รายการบริการ/ช่าง + ฟังก์ชันจัดการคิว
-firestore.rules         กฎ Firestore
-โครงสร้างข้อมูล (Firestore)
+<img width="581" height="326" alt="image" src="https://github.com/user-attachments/assets/58f25ea2-1bfa-4003-a567-6e0327ef5c15" />
+
 
 queues/{id}
 
