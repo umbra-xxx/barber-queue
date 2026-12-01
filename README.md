@@ -39,11 +39,7 @@ Tech stack: Next.js 14 (App Router) · Tailwind CSS · Firebase Firestore (Real-
 <img width="324" height="365" alt="image" src="https://github.com/user-attachments/assets/d583a250-eaed-4ed2-a1f1-142e071d5b18" />
 
 
-
-
-
-
-
+--------------------------------------------------------------------------------------------------------------------------------
 
 <img width="678" height="345" alt="image" src="https://github.com/user-attachments/assets/e14f1c84-e0b4-4765-8e48-11e4487841dc" />
 
@@ -56,17 +52,12 @@ Tech stack: Next.js 14 (App Router) · Tailwind CSS · Firebase Firestore (Real-
 
 จอหน้าร้าน /display: เปิดบนทีวีหรือไอแพดหน้าร้าน แสดงเลขคิวปัจจุบันขนาดใหญ่เต็มจอ พร้อมคิวถัดไป
 
-
-
-
-
+--------------------------------------------------------------------------------------------------------------------------------
 
 <img width="341" height="251" alt="image" src="https://github.com/user-attachments/assets/a62dda5d-4720-434b-8147-8622c72a2ede" />
 
 
-
-
-
+--------------------------------------------------------------------------------------------------------------------------------
 
 
 <img width="581" height="326" alt="image" src="https://github.com/user-attachments/assets/58f25ea2-1bfa-4003-a567-6e0327ef5c15" />
